@@ -47,3 +47,11 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Python (KinoCodeBot)
+__pycache__/
+*.pyc
+.pythonlibs/
+.env
+logs/*.log
+.venv/

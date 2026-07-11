@@ -1,0 +1,475 @@
+# 🎬 KinoCodeBot — Professional Telegram Kino Boti
+
+## Vazifa
+
+Python (**Aiogram 3**) yordamida professional Telegram kino botini yarating.
+
+Botning barcha matnlari, tugmalari, xabarlari va admin paneli **100% o'zbek (lotin)** tilida bo'lsin.
+
+Kod professional, toza, modul ko'rinishida va keyinchalik kengaytirish uchun qulay yozilsin.
+
+---
+
+# Texnologiyalar
+
+* Python 3.12+
+* Aiogram 3
+* PostgreSQL
+* SQLAlchemy
+* Alembic
+* asyncpg
+* python-dotenv
+
+---
+
+# Muhim talab
+
+❌ Kinolar hostingga saqlanmaydi.
+
+❌ file_id ishlatilmaydi.
+
+✅ Telegramdagi PRIVATE KANAL kino bazasi sifatida ishlatiladi.
+
+Bot admini barcha kinolarni private kanalga yuboradi.
+
+Bazada faqat quyidagilar saqlanadi:
+
+* Kino kodi
+* Kino nomi
+* message_id
+* channel_id
+* Janr
+* Yil
+* Davlat
+* Davomiyligi
+* Til
+* Tavsif
+* Qo'shilgan sana
+
+Foydalanuvchi kod yuborganda bot:
+
+copyMessage()
+
+orqali private kanaldagi kinoni foydalanuvchiga yuboradi.
+
+---
+
+# /start
+
+/start bosilganda:
+
+Agar foydalanuvchi majburiy kanallarga obuna bo'lmagan bo'lsa:
+
+"Botdan foydalanish uchun quyidagi kanallarga obuna bo'ling."
+
+Tugmalar:
+
+📢 1-kanal
+
+📢 2-kanal
+
+📢 3-kanal
+
+✅ Tekshirish
+
+Obuna bo'lsa:
+
+Asosiy menyu ochiladi.
+
+---
+
+# Asosiy menyu
+
+🎬 Kino kodi
+
+🔍 Kino qidirish
+
+🎭 Janrlar
+
+📺 Seriallar
+
+🎞 Multfilmlar
+
+🆕 Yangi kinolar
+
+🔥 Mashhur kinolar
+
+❤️ Sevimlilar
+
+📞 Admin bilan bog'lanish
+
+ℹ️ Yordam
+
+---
+
+# Kino kodi
+
+Foydalanuvchi:
+
+1025
+
+deb yuborsa.
+
+Bot bazadan kodni topadi.
+
+Topilsa:
+
+copyMessage()
+
+orqali kinoni yuboradi.
+
+Topilmasa:
+
+❌ Bunday kodli kino topilmadi.
+
+---
+
+# Kino qidirish
+
+Nomi bo'yicha qidirish.
+
+Masalan:
+
+avatar
+
+Natija:
+
+Avatar
+
+Avatar 2
+
+Avatar 3
+
+Inline tugmalar bilan.
+
+---
+
+# Janrlar
+
+Jangari
+
+Komediya
+
+Drama
+
+Fantastika
+
+Qo'rqinchli
+
+Sarguzasht
+
+Tarixiy
+
+Romantik
+
+Detektiv
+
+Animatsiya
+
+Hujjatli
+
+va boshqalar.
+
+---
+
+# Sevimlilar
+
+❤️ Qo'shish
+
+🗑 O'chirish
+
+📄 Ro'yxatni ko'rish
+
+---
+
+# Seriallar
+
+Fasllar
+
+Qismlar
+
+Kod orqali yuborish
+
+---
+
+# Multfilmlar
+
+Oddiy kinolar kabi ishlaydi.
+
+---
+
+# Admin panel
+
+/admin
+
+Faqat adminlar kira oladi.
+
+Bo'limlar:
+
+🎬 Kinolar
+
+📺 Seriallar
+
+🎞 Multfilmlar
+
+📂 Janrlar
+
+📢 Reklama
+
+📊 Statistika
+
+👥 Foydalanuvchilar
+
+📢 Majburiy kanallar
+
+⚙️ Sozlamalar
+
+---
+
+# Kino qo'shish
+
+Admin:
+
+"Kino qo'shish"
+
+Bot:
+
+"Videoni yuboring."
+
+Video kelgach:
+
+Bot uni avtomatik private kanalga yuboradi.
+
+Keyin so'raydi:
+
+Kino kodi
+
+Kino nomi
+
+Janr
+
+Yili
+
+Davlat
+
+Davomiyligi
+
+Til
+
+Tavsif
+
+Hammasi saqlanadi.
+
+---
+
+# Kino tahrirlash
+
+Kod
+
+Nom
+
+Janr
+
+Yil
+
+Davlat
+
+Davomiyligi
+
+Til
+
+Poster
+
+Tavsif
+
+---
+
+# Kino o'chirish
+
+Bazadan o'chirish.
+
+Istalsa private kanaldan ham o'chirish.
+
+---
+
+# Majburiy kanallar
+
+➕ Kanal qo'shish
+
+❌ Kanal o'chirish
+
+📄 Kanallar ro'yxati
+
+✅ Faollashtirish
+
+⛔ O'chirish
+
+---
+
+# Reklama
+
+Matn
+
+Rasm
+
+Video
+
+Forward
+
+Inline tugmalar
+
+Yuborish statistikasi.
+
+---
+
+# Statistika
+
+👥 Jami foydalanuvchilar
+
+🆕 Bugungi foydalanuvchilar
+
+🎬 Kinolar soni
+
+🔍 Qidiruvlar soni
+
+🔥 Eng mashhur kinolar
+
+📈 Faol foydalanuvchilar
+
+---
+
+# Foydalanuvchilar
+
+ID orqali qidirish
+
+Ban
+
+Unban
+
+Ma'lumotlarni ko'rish
+
+---
+
+# Ma'lumotlar bazasi
+
+users
+
+movies
+
+favorites
+
+categories
+
+required_channels
+
+admins
+
+statistics
+
+broadcast_logs
+
+search_logs
+
+---
+
+# Xavfsizlik
+
+Spam himoyasi
+
+Flood Control
+
+Rate Limit
+
+Admin tekshiruvi
+
+Log tizimi
+
+Xatolarni yozish
+
+Input validation
+
+---
+
+# Loyiha tuzilishi
+
+config/
+
+database/
+
+models/
+
+handlers/
+
+middlewares/
+
+filters/
+
+services/
+
+repositories/
+
+keyboards/
+
+states/
+
+utils/
+
+admin/
+
+user/
+
+logs/
+
+main.py
+
+---
+
+# Kod sifati
+
+Asinxron.
+
+Type Hint.
+
+Professional.
+
+file:///home/mrfergo/Downloads/31dfd601-8f75-40ab-9c6c-95fc04ea0063.zip
+
+Har bir modul alohida.
+
+Kod takrorlanmasin.
+
+FSM ishlatilsin.
+
+Inline Keyboard.
+
+Reply Keyboard.
+
+Middleware.
+
+Filter.
+
+Service Layer.
+
+Repository Pattern.
+
+Environment Variables.
+
+---
+
+# Yakuniy talab
+
+AI butun loyihani **boshlanishidan oxirigacha to'liq yaratishi kerak**.
+
+Hech qanday:
+
+* TODO
+* continue...
+* keyin yozaman
+* placeholder
+* ...
+
+bo'lmasin.
+
+Har bir fayl to'liq yozilsin.
+
+Loyiha ishga tushishga tayyor holatda bo'lsin.
