@@ -42,3 +42,9 @@ timeoutMs = 20000
 [nix]
 channel = "stable-25_05"
 packages = ["postgresql"]
+
+[userenv]
+
+[userenv.shared]
+ADMIN_IDS = "7781534875"
+STORAGE_CHANNEL_ID = "-1004376200001"
